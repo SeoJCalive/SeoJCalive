@@ -21,24 +21,25 @@
 
 ## 🐕 Research in progress
 
-**[go2-local-navigation](https://github.com/SeoJCalive/go2-local-navigation)** · Unitree Go2 + Jetson AGX Orin · ROS 2, SLAM Toolbox, Nav2
-- 센서·TF 계약 검증부터 장애물 후보, Nav2 local costmap, SLAM 지도 생성까지 단계적으로 확장하는 자율주행 파이프라인
-- AGX에서 30분 soak 테스트(46 PASS · 1 WARN), 리플레이 기반 SLAM 연속성 튜닝
-- *Status: candidate* — 실주행·localization·목적지 주행은 검증 중 (physical driving & localization not yet verified)
+**[go2-local-navigation](https://github.com/SeoJCalive/go2-local-navigation)** · Unitree Go2 (MuJoCo) · ROS 2, SLAM Toolbox, AMCL, Nav2
+- MuJoCo에서 가상 LiDAR로 SLAM 지도를 생성·저장하고, 저장 지도 위에서 AMCL과 Nav2(NavFn·DWB)로 방 사이를 주행하는 파이프라인 (별도 FIFO 브리지로 외부 RL 보행 정책 연동)
+- 시뮬레이션 결과: SLAM 지도 저장(최대 위치 오차 0.08 m), 넓은 공간 5목표 **17/17**, 세 방 3목표 **16/16**(최소 여유 0.15 m), 지도에 없는 박스 우회 **20/20**, RViz 클릭 데모 **3/3**
+- 데모 영상: [SLAM 지도 작성 (5×)](https://github.com/SeoJCalive/go2-local-navigation/releases/download/demo-videos/slam-mapping-5x.mp4) · [목표 3개 주행 (5×)](https://github.com/SeoJCalive/go2-local-navigation/releases/download/demo-videos/rviz-three-goals-5x.mp4) · *Simulation — LiDAR SLAM mapping & saved-map Nav2 navigation in MuJoCo*
 
 ## 🎾 Open source
 
-**[Filee](https://github.com/KnifeLemon/Filee)** · Collaborator · [21 merged PRs](https://github.com/KnifeLemon/Filee/pulls?q=is%3Apr+author%3ASeoJCalive+is%3Amerged)<br>
+**[Filee](https://github.com/KnifeLemon/Filee)** · Collaborator · [49 merged PRs](https://github.com/KnifeLemon/Filee/pulls?q=is%3Apr+author%3ASeoJCalive+is%3Amerged) (2 open)<br>
 180+ 포맷을 오프라인에서 드래그로 변환하는 오픈소스 파일 변환기 (C# / .NET) · A drag-and-drop offline file converter
-- 기능: 이미지 배경 제거, 원근 보정 크롭, `.fon` 비트맵 폰트 → TTF/OTF/WOFF, Garmin FIT · iCalendar · Apple Voice Memos 읽기, macOS 백그라운드 모드
-- 품질: 언어 리소스 일괄 게시로 App 테스트 CI 약 10배 단축, DDS 색상 채널 뒤바뀜 수정
+- 기능: 이미지 배경 제거, 원근 보정 크롭, `.fon` 비트맵 폰트 → TTF/OTF/WOFF, Garmin FIT · iCalendar · Apple Voice Memos 읽기, PDF 병합(원본별 북마크·용지 크기 통일), 설정 분야(Fields) 스위치·포맷 등급표, CLI `--json` 프리셋·엔진 힌트, 이미지 크기 범위(KB/MB), macOS 백그라운드 모드
+- 품질: 언어 리소스 일괄 게시로 App 테스트 CI 약 10배 단축 및 커스텀 강조색 일괄 게시, PDF 병합·편집·PDF/A 변환 시 북마크·링크·폼 필드·페이지 라벨 보존, DDS 색상 채널 뒤바뀜 및 Markdown → PDF 중·일문 내 영문 폰트 수정, macOS DMG 레이아웃·빌드 의존성 고정
 
 ## 🏠 Projects
 
 | Project | Stack | 설명 · Description |
 |---|---|---|
 | [network-systems-lab](https://github.com/SeoJCalive/network-systems-lab) | Python (stdlib) · TCP/JSON | 장애 시 ACK·재시도·우회 경로를 관찰하는 교육용 네트워크 시뮬레이터 · Failover routing simulator with web UI |
-| HANKAN | C# · ASP.NET · SQLite | Windows 폴더를 웹 파일 공유 공간으로 만드는 서비스. AES-256-GCM 저장 암호화, DPAPI 키 보호, 공유 만료·변조 감지 · Self-hosted file sharing with encrypted storage |
+| [HANKAN](https://github.com/SeoJCalive/HANKAN) | C# · ASP.NET · SQLite | Windows 폴더를 웹 파일 공유 공간으로 만드는 서비스. AES-256-GCM 저장 암호화, DPAPI 키 보호, 공유 만료·변조 감지 · Self-hosted file sharing with encrypted storage |
+| [lx-weekly-plan](https://github.com/SeoJCalive/lx-weekly-plan)<br>[lx.1e8doggy.com](https://lx.1e8doggy.com) | Bun · React 19 · TypeScript · SQLite | LX 주간업무 계획을 웹에서 실시간 미리보기와 함께 작성·단계별 결재(처→실→본부)·게시하고, 원본 한글 양식 그대로 hwpx로 출력하는 시스템 · Web-based weekly plan authoring, multi-stage approval, and hwpx export |
 
 ## 🐾 Activity
 
