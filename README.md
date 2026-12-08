@@ -14,7 +14,7 @@
 
 **INT8 PTQ 객체 탐지에서 캘리브레이션 데이터의 객체 크기 분포에 따른 성능 영향 분석**<br>
 *Performance Impact Analysis of Object Size Distribution in Calibration Data for INT8 PTQ Object Detection*<br>
-**서재철**, 이석훈†, 정동원†, 정현준† · 한국정보기술학회 2026 하계종합학술대회 · [DBpia](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12901098)
+**서재철**, 이석훈†, 정동원†, 정현준† · 한국정보기술학회 2026 하계종합학술대회 · 🏆 동상 · [DBpia](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12901098)
 
 > COCO 2017과 YOLO26으로 캘리브레이션 데이터의 객체 크기 분포(무작위·대형·소형·균형)를 바꿔 INT8 PTQ 성능을 비교했습니다. 치우친 분포는 특정 크기 객체의 성능을 선택적으로 떨어뜨렸고, 균형 분포는 기준선 근처에서 안정적이었습니다.<br>
 > Skewed calibration sets selectively hurt specific object sizes under INT8 PTQ; a size-balanced set stays near baseline.
@@ -39,7 +39,7 @@
 |---|---|---|
 | [network-systems-lab](https://github.com/SeoJCalive/network-systems-lab) | Python (stdlib) · TCP/JSON | 장애 시 ACK·재시도·우회 경로를 관찰하는 교육용 네트워크 시뮬레이터 · Failover routing simulator with web UI |
 | [HANKAN](https://github.com/SeoJCalive/HANKAN) | C# · ASP.NET · SQLite | Windows 폴더를 웹 파일 공유 공간으로 만드는 서비스. AES-256-GCM 저장 암호화, DPAPI 키 보호, 공유 만료·변조 감지 · Self-hosted file sharing with encrypted storage |
-| [lx-weekly-plan](https://github.com/SeoJCalive/lx-weekly-plan)<br>[lx.1e8doggy.com](https://lx.1e8doggy.com) | Bun · React 19 · TypeScript · SQLite | LX 주간업무 계획을 웹에서 실시간 미리보기와 함께 작성·단계별 결재(처→실→본부)·게시하고, 원본 한글 양식 그대로 hwpx로 출력하는 시스템 · Web-based weekly plan authoring, multi-stage approval, and hwpx export |
+| [lx-weekly-plan](https://github.com/SeoJCalive/lx-weekly-plan) 🏆 우수상<br>[lx.1e8doggy.com](https://lx.1e8doggy.com) | Bun · React 19 · TypeScript · SQLite | LX 주간업무 계획을 웹에서 실시간 미리보기와 함께 작성·단계별 결재(처→실→본부)·게시하고, 원본 한글 양식 그대로 hwpx로 출력하는 시스템 · Web-based weekly plan authoring, multi-stage approval, and hwpx export |
 
 ## 🐾 Activity
 
